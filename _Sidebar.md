@@ -1,1 +1,1 @@
-[How to use sonycam CLI]
+[How to use sonycam CLI](sonycam_CLI)
