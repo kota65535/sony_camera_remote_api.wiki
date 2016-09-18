@@ -1,3 +1,1 @@
-hoge
-piyo
-fuga
+[How to use sonycam CLI]
