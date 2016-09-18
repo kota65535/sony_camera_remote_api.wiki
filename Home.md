@@ -3,6 +3,7 @@
 ## Navigation
 
 * [Installation](installation)
+* [Supported APIs](supported_APIs)
 * [Using wrapper methods](wrapper_methods)
 * [Using sonycam CLI](sonycam_CLI)
 * [Advanced topics](advanced_topics)
