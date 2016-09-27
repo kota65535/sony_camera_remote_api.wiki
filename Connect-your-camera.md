@@ -20,6 +20,13 @@ unless shelf.connect
 end
 ```
 
+If the connection is successful, now you can use `SonyRemoteCameraAPI::Camera` class. It can be initialized by giving `Shelf` instance you used so far.
+
+```
+cam = SonyCameraRemoteAPI::Camera.new shelf
+```
+
+All of APIs and wrapper methods can be called via `Camera` class instance. Let's see how to use it in the next tutorial.
 
 
 
