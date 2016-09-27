@@ -6,8 +6,8 @@ Next, you can add your camera's connection setting by `shelf#add`. A connection 
 require 'sony_camera_remote_api'
 
 shelf = SonyCameraRemoteAPI::Shelf.new
-shelf.add 'DIRECT-xxxx:HDR-AZ1', 'xxxxxxxx', 'wlan0'
-shelf.add 'DIRECT-xxxx:ILCE-QX1', 'xxxxxxxx', 'wlan0'
+shelf.add 'DIRECT-xxxx:HDR-AZ1', 'passwd00', 'wlan0'
+shelf.add 'DIRECT-xxxx:ILCE-QX1', 'passwd01', 'wlan0'
 ```
 
 To select the camera you want to use from the above, call `shelf#select` with its SSID. Given SSID can be its partial string as long as it is unique among all cameras. You can connect to the selected camera by calling `shelf#connect`, which returns true if succeeded, otherwise false.
