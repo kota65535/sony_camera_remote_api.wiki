@@ -22,7 +22,7 @@ end
 
 If the connection is successful, now you can use `SonyRemoteCameraAPI::Camera` class. It can be initialized by giving `Shelf` instance you used so far.
 
-```
+```ruby
 cam = SonyCameraRemoteAPI::Camera.new shelf
 ```
 
