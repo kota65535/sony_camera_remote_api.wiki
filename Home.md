@@ -6,6 +6,7 @@
 * [Supported APIs](Supported APIs)
 * Tutorials
     * [Connect your camera](Connect your camera)
+    * [Camera functions and Shoot modes]
     * [Capture still images]
     * [Record movies]
     * [Manipulate contents]
