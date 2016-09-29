@@ -39,7 +39,7 @@ You must call `#change_function_to_shoot 'still', 'Burst'` before shooting.
 
 ```ruby
 cam.change_function_to_shoot 'still', 'Burst'
-cam.capture_still
+filenames = cam.capture_still
 puts filename		#=> ['DSC_xxxx.JPG', 'DSC_yyyy.JPG', 'DSC_zzzz.JPG' ... ] 
 ```
 
