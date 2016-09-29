@@ -26,6 +26,6 @@ After connection is succeeded, all you have to do is creating a `SonyRemoteCamer
 cam = SonyCameraRemoteAPI::Camera.new shelf
 ```
 
-Excellent!, let's move on the other tutorials of the various useful shooting functions.
+Excellent! Let's move on the other tutorials of the various useful shooting functions.
 
 
