@@ -85,7 +85,7 @@ You can use `prefix` and `dir` keyword arguments as well as Burst Shooting.
 
 ## Interval still recording
 
-This is so called 'Time-lapse' shooting. Inteval still recording can be started by `#start_interval_recording` and then it continues to take pictures by fixed intervals until it is stopped by `#stop_interval_recording`. You must call `#change_function_to_shoot('intervalstill')` before shooting.
+This is so called 'Time-lapse' shooting. Inteval still recording can be started by `#start_interval_recording`, and then it continues to take pictures by a fixed interval until it is stopped by `#stop_interval_recording`. You must call `#change_function_to_shoot('intervalstill')` before shooting.
 
 ```ruby
 cam.change_function_to_shoot 'intervalstill'
