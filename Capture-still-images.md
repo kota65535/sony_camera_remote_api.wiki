@@ -54,7 +54,7 @@ puts filename		#=> ['TEST_0.JPG', 'TEST_1.JPG', 'TEST_2.JPG' ... ]
 If the file is already exists, the next sequential number is used (not overwritten).
 
 
-## Motion Shot
+## Motion shot
 
 Motion Shot takes 10 pictures like Burst shooting, but they are combined into one picture rendering the object's movement.
 You must call `#change_function_to_shoot('still', 'MotionShot')` before shooting.
@@ -67,7 +67,7 @@ puts filename		#=> 'DSC_xxxx.JPG'
 
 You can use `filename` and `dir` keyword arguments as well as Single Shooting.
 
-## Continuous Shooting
+## Continuous shooting
 
 Continuous Shooting can be started by `#start_continous_shooting`, and then it continues to take pictures until it is stopped by `#stop_continous_shooting`. You must call `#change_function_to_shoot('still', 'Continuous')` or  `#change_function_to_shoot('still', 'Spd Priority Cont.')` before shooting.
 
@@ -94,4 +94,5 @@ sleep 5
 filenames = cam.stop_interval_recording transfer: true, prefix: 'TEST', dir: 'image'
 ```
 
+Note that `transfer: true` keyword argument is given to `#stop_interval_recording`, because it does not transfer pictures by default.
 You can use `prefix` and `dir` keyword arguments as well as Burst Shooting.
