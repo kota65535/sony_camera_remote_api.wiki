@@ -1,4 +1,4 @@
-The first step to utilize Sony Camera Remote API is connecting a camera to your PC (or device) with Direct Wi-Fi. If you want to do it automatically rather than clicking GUI buttons, you can use `SonyCameraRemoteAPI::Shelf` class. It is introduced to manage Wi-Fi connections of multiple cameras.  
+The first step to utilize Sony Camera Remote API is connecting your camera to the PC (or device) with Direct Wi-Fi. If you want to do it automatically rather than clicking GUI buttons, you can use `SonyCameraRemoteAPI::Shelf` class. It is introduced to manage Wi-Fi connections of multiple cameras.  
 `Shelf` class uses one file where connection settings are saved. Its default file path is `~/sonycam.shelf`, or you can specify other file at initialization.  
 Next, you can add your camera's connection setting by `shelf#add`. A connection setting consists of 3 elements: SSID, password and interface by which you connect. Once added cameras, they are saved immediately to the file. So you don't have to add cameras each time.
 
@@ -20,15 +20,12 @@ unless shelf.connect
 end
 ```
 
-If the connection is successful, now you can use `SonyRemoteCameraAPI::Camera` class. It can be initialized by giving `Shelf` instance you used so far.
+After connection is succeeded, all you have to do is creating a `SonyRemoteCameraAPI::Camera` class instance, which is the entry-point of all APIs and wrapper methods. It can be initialized by giving `Shelf` instance.
 
 ```ruby
 cam = SonyCameraRemoteAPI::Camera.new shelf
 ```
 
-All of APIs and wrapper methods can be called via `Camera` class instance. Let's see how to use it in the next tutorial!
-
-
-
+Excellent!, let's move on the other tutorials of the various useful shooting functions.
 
 
