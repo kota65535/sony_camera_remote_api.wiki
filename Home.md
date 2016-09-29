@@ -5,7 +5,7 @@
 * [Installation](Installation)
 * [Supported APIs](Supported APIs)
 * Tutorials
-    * [Connect to your camera](Connect to your camera)
+    * [Connect to your camera](Connect your camera)
     * [Capture still images](Capture still images)
     * [Record movies]
     * [Manipulate contents]
