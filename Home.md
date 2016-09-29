@@ -7,7 +7,7 @@
 * Tutorials
     * [Connect your camera](Connect your camera)
     * [Capture still images](Capture still images)
-    * [Record movies]
+    * [Record movies](Record movies)
     * [Manipulate contents]
     * [Get/Set parameters]
     * [Stream liveview images]
