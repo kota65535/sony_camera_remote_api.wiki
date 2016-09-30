@@ -8,7 +8,7 @@ Rather than get the response of an API and check the error code, you can use fol
 
 ## Definition of a parameter
 
-In the API reference, All APIs are classified into API groups by its function.
+As you can see in the API reference, Each API is classified into an API group.
 Some API groups are related to shooting functions, e.g. "Still capture" API group.
 On the other hand, some groups have getter/setter API of the certain value that control the shooting behavior by the value, e.g. "Exposure Mode" API group.
 We call each variable handled via the latter API groups "Parameter".
