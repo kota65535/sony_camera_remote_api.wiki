@@ -2,9 +2,11 @@ Sony cameras have various setting parameters that control each shooting function
 Changing these parameters should take many things into consideration, e.g. whether it is supported, current camera status, shooting modes, and so on.
 Rather than get the response of an API and check the error code, you can use following sophisticated accessor methods.
 
-`#get_parameter`
-`#get_current`
-`#set_parameter`
+| Method           | Usage                                                    |
+|------------------|----------------------------------------------------------|
+| `#get_current`   | Get current value of the parameter                       |
+| `#get_parameter` | Get currenet/available/supported values of the parameter |
+| `#set_parameter` | Set the parameter to the specified value                 |
 
 ## Definition of a parameter
 
