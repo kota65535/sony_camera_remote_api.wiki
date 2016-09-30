@@ -108,7 +108,7 @@ sleep 5
 filenames = cam.stop_interval_recording transfer: true, prefix: 'TEST', dir: 'image'
 ```
 
-Note that `transfer: true` keyword argument is given to `#stop_interval_recording`, because it does not transfer pictures by default for the reason of the transfer time.
+Transferring images is also disabled by default, as well as Continuous shooting.
 You can use `prefix` and `dir` keyword arguments as well as Burst Shooting.
 
 You can change the interval time by setting +Interval time+ parameter. For example, this set interval time to 2 secounds.
