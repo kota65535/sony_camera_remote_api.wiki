@@ -9,7 +9,7 @@
     * [Capture still images](Capture still images)
         * [Single shooting](Single shooting)
         * [Continuous shooting](Continuous shooting)
-        * [Interval still recording]
+        * [Interval still recording](Interval still recording)
     * [Record movies](Record movies)
     * [Manipulate contents]
     * [Accessing parameters](Accessing parameters)
