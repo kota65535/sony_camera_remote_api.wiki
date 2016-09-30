@@ -9,7 +9,7 @@
     * [Capture still images](Capture still images)
     * [Record movies](Record movies)
     * [Manipulate contents]
-    * [Get/Set parameters]
+    * [Get/Set parameters](Get/Set parameters)
     * [Stream liveview images]
     * [Zoom and focus]
 * [Using sonycam CLI]
