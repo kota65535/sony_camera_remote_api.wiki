@@ -15,7 +15,7 @@ filename = cam.capture_still
 puts filename		#=> 'DSC_xxxx.JPG'
 ```
 
-By running this code, the post-view of captured still image is transferred to the client PC, and then its filename is returned. 
+By running this code, A post-view image of the captured image is transferred immediately to the client PC, and then its filename is returned. 
 
 You can specify the filename of the saved image and directory by `filename` and `dir` keyword argument.
 In this example, transferred post-view is saved as 'TEST.JPG' in the 'images' directory. 
