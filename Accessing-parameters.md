@@ -50,8 +50,8 @@ So, the number of available values can be smaller than that of supported values 
 ## Set parameters
 
 `#set_parameter` takes parameter name symbol and value as arguments, and then tries to set the parameter and returns the result as `Hash`.
-If the value is set successfuly, `result[:current]` is changed to new value and `result[:old]` is old value.
-If the new value and old value are equal, `result[:current]` is not changed and `result[:old]` is `nil`.
+If the value is set successfuly, `result[:current]` is the new value and `result[:old]` is the old value.
+If the new value and old value are equal, `result[:current]` is the value and `result[:old]` is `nil`.
 
 ```ruby
 result = cam.set_parameter :FlashMode, 'slowSync'
