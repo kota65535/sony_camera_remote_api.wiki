@@ -21,11 +21,49 @@ Note that a parameter name is referred as a Symbol, which is the part of an API 
 For example, "Exposure Mode" parameter is referred as `:ExposureMode`, because the API group has `getExposureMode` and  `setExposureMode` API.
 
 
-## Get current/available/supported values of the parameter
+## Get current values
 
-`#get_parameter` takes parameter name symbol as an argument, and returns the hash of current/available/supported values of the parameter. Parameter names are the part of its API group.
+`#get_current` takes parameter name symbol as an argument, and then returns the current value of the parameter.
 
 ```ruby
-cam.get_parameter :ZoomSetting
+value = cam.get_parameter :ZoomSetting
+puts value
 ```
+
+## Get current/available/supported values
+
+`#get_parameter` takes parameter name symbol as an argument, and returns the hash of current/available/supported values of the parameter. 
+
+```ruby
+values = cam.get_parameter :ZoomSetting
+puts values[:current]
+```
+
+Here the difference of available values and supported values:
+
+* Available values: are the values that can be set now.
+* Supported values: are all possible values of the parameter.
+
+So, the number of available values can be smaller than that of supported values for some reasons.
+
+
+## Set parameters
+
+`#set_parameter` takes parameter name symbol and value as arguments, and then tries to set the parameter to the value.
+
+```ruby
+values = cam.set_parameter :ZoomSetting
+puts values[:current]
+```
+
+## Exceptions
+
+Possible exceptions raised by these methods are as followings:
+
+
+## Don't raise Exceptoins: I know it.
+
+
+
+
 
