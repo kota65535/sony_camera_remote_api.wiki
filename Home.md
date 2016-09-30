@@ -10,7 +10,7 @@
         * [Single shooting](Single shooting)
         * [Continuous shooting](Continuous shooting)
         * [Interval still recording](Interval still recording)
-    * [Record movies](Record movies)
+    * [Recording movies](Record movies)
     * [Manipulate contents]
     * [Accessing parameters](Accessing parameters)
     * [Stream liveview images]
