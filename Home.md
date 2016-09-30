@@ -7,6 +7,9 @@
 * Tutorials
     * [Connect your camera](Connect your camera)
     * [Capture still images](Capture still images)
+        * [Single shooting](Single shooting)
+        * [Continuous shooting](Continuous shooting)
+        * [Interval still recording]
     * [Record movies](Record movies)
     * [Manipulate contents]
     * [Accessing parameters](Accessing parameters)
