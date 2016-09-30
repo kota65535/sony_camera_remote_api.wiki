@@ -60,6 +60,13 @@ puts values[:current]
 
 Possible exceptions raised by these methods are as followings:
 
+| Exception         | Reason                                      |
+|-------------------|---------------------------------------------|
+| `APINotSupported` | The API is not supported by the camera.     |
+| `APINotAvailable` | The API is supported but not available now. |
+| `IllegalArgument` | Given argument is not available or illegal. |
+| `APIForbidden`    | This API is forbidden to the general users. |
+
 
 ## Don't raise Exceptoins: I know it.
 
