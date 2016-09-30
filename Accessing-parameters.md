@@ -68,13 +68,12 @@ Possible exceptions raised by these methods are as followings:
 | `APIForbidden`    | This API is forbidden to the general users. |
 
 
-## Don't raise Exceptoins: I know it.
+## Don't raise Exceptions: I know it.
 
 Assume you are writing some program that can work with the several camera models.
-It is annoying that you must catch exceptions for almost every parameters because it is possible to be unsupported. 
+It is annoying to catch every exceptions for almost parameters because it may be unsupported. 
 In this situation, you can suppress exceptions by appending '!' to the end of method name like `set_parameter!`.
-'!' marked methods return nil if it is failed instead of raising exceptions.
-
+'!' marked methods return `nil` if it is failed instead of raising exceptions.
 
 ```ruby
 cam.set_parameter! :ExposureMode, 'Program Auto'
