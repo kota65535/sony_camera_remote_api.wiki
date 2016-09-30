@@ -1,7 +1,7 @@
-There are roughly 3 ways to shoot still images for Sony cameras:
+There are roughly 3 shooting functions to capture still images for Sony cameras. Jump to each page to continue.
 
-* Single shooting
-* Continuous shooting
-* Interval still recording
+* [Single shooting](Single shooting)
+* [Continuous shooting](Continuous shooting)
+* [Interval still recording](Interval still recording)
 
 
