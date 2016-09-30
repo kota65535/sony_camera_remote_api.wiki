@@ -6,8 +6,8 @@ There are roughly 3 ways to shoot still images for Sony cameras:
 
 ## Single shooting
 
-Single shooting takes one picture at a time. Before shooting, you should set camera function and shoot mode by calling `#change_function_to_shoot('still')`.
-If your camera supports Continuous Shooting Mode, call `#change_function_to_shoot('still', 'Single')` instead of it.
+Single shooting takes one picture at a time. Before shooting, you should set camera function and shoot mode by calling `#change_function_to_shoot('still', 'Single')`.
+If your camera does not support Continuous Shooting Mode, just call `#change_function_to_shoot('still')`.
 
 ```ruby
 cam.change_function_to_shoot 'still', 'Single'
