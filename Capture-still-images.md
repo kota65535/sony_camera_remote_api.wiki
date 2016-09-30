@@ -1,18 +1,13 @@
-There are 5 ways to shoot still images for Sony cameras as followings:
+There are roughly 3 ways to shoot still images for Sony cameras:
 
 * Single shooting
-* Burst shooting
-* Motion shot
 * Continuous shooting
 * Interval still recording
 
-
 ## Single shooting
 
-Single shooting takes one picture at a time.
-You must call `#change_function_to_shoot('still')` before shooting. 
+Single shooting takes one picture at a time. Before shooting, you should set camera function and shoot mode by calling `#change_function_to_shoot('still')`.
 If your camera supports Continuous Shooting Mode, call `#change_function_to_shoot('still', 'Single')` instead of it.
-
 
 ```ruby
 cam.change_function_to_shoot 'still', 'Single'
@@ -20,26 +15,24 @@ filename = cam.capture_still
 puts filename		#=> 'DSC_xxxx.JPG'
 ```
 
-A Captured image is immediately transferred to the client PC, and the filename of the image is returned.
-You can specify the filename of the image and directory by `filename` and `dir` keyword argument.
-For example, when you want to save the image as 'TEST.JPG' to the 'images' directory:
+By running this code, the post-view of captured still image is transferred to the client PC, and then its filename is returned. 
+
+You can specify the filename of the saved image and directory by `filename` and `dir` keyword argument.
+In this example, transferred post-view is saved as 'TEST.JPG' in the 'images' directory. 
+If 'TEST.JPG' already exists, it will be overwritten.
 
 ```ruby
 filename = cam.capture_still filename: 'TEST.JPG', dir: 'images'
 puts filename		#=> 'TEST.JPG'
 ```
 
-If 'TEST.JPG' already exists, it will be overwritten.
+In some cases, original images saved in the camera storage is a little too big to transfer.
+You can make compressed images to be transferred by setting *Postview Image Size* parameter.
+In this example, *Postview Image Size* is set to 2 Mega pixels, which is much faster to be transferred than original size.
 
-Maybe you feel the size of images are a little too big that it takes much time to complete transferring. 
-You can change the transferred image size by setting +Postview Image Size+ parameter as following:
-
-```
+```ruby
 cam.set_parameter :PostviewImageSize, '2M'
 ```
-
-This set +Postview Image Size+ to 2 Mega pixels, that makes a transfer much faster while the original images in the camera storage are not affected.
-
 
 ## Burst shooting
 
