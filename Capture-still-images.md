@@ -26,8 +26,8 @@ filename = cam.capture_still filename: 'TEST.JPG', dir: 'images'
 puts filename		#=> 'TEST.JPG'
 ```
 
-In some cases, original images saved in the camera storage is a little too big to transfer.
-You can make compressed images to be transferred by setting *Postview Image Size* parameter.
+In some cases, you may not need to get high pixel images as original ones saved in the camera storage.
+You can get compressed images transferred by setting *Postview Image Size* parameter.
 In this example, *Postview Image Size* is set to 2 Mega pixels, which is much faster to be transferred than original size.
 
 ```ruby
