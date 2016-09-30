@@ -12,8 +12,8 @@ Rather than get the response of an API and check the error code, you can use fol
 
 As you can see in the API reference, Each API is classified into an API group.
 Some API groups are related to shooting functions, e.g. "Still capture" API group.
-On the other hand, some groups have getter/setter API of the certain value that control the shooting behavior by the value, e.g. "Exposure Mode" API group.
-We call the variable handled via such the latter API groups "Parameter".
+On the other hand, some groups have getter/setter API of the certain variable that control the shooting behavior by its value, e.g. "Exposure Mode" API group.
+We call the latter API groups "Parameter API groups", and call the variable "Parameter".
 
 You can see what parameters are available from [this link]().
 
