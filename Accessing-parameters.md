@@ -49,11 +49,20 @@ So, the number of available values can be smaller than that of supported values 
 
 ## Set parameters
 
-`#set_parameter` takes parameter name symbol and value as arguments, and then tries to set the parameter to the value.
+`#set_parameter` takes parameter name symbol and value as arguments, and then tries to set the parameter and returns the result as `Hash`.
+If the value is set successfuly, `result[:current]` is changed to new value and `result[:old]` is old value.
+If the new value and old value are equal, `result[:current]` is not changed and `result[:old]` is `nil`.
 
 ```ruby
-values = cam.set_parameter :ZoomSetting
-puts values[:current]
+result = cam.set_parameter :FlashMode, 'slowSync'
+if result[:old]
+  puts "The value is changed from '#{result[:old]}' to '#{result[:current]}'."
+else
+  puts 'The value is not changed.'
+end
+puts "current value   : #{result[:current]}"
+puts "available values: #{result[:available]}"
+puts "old value       : #{result[:old]}"
 ```
 
 ## Exceptions
