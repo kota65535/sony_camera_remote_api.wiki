@@ -6,7 +6,7 @@
 * [Supported APIs](Supported APIs)
 * Tutorials
     * [Connect your camera](Connect your camera)
-    * [Capture still images](Capture still images)
+    * [Capturing still images](Capturing still images)
         * [Single shooting](Single shooting)
         * [Continuous shooting](Continuous shooting)
         * [Interval still recording](Interval still recording)
