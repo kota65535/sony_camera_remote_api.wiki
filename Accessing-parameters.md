@@ -16,7 +16,7 @@ We call the variable handled via such the latter API groups "Parameter".
 You can see what parameters are available from [this link]().
 
 Note that a parameter name is referred as a Symbol, which is the part of an API name of the corresponding API group.
-For example, "Exposure Mode" parameter is referred as `:ExposureMode`, because the API group has `getExposureMode`, `setExposureMode` API.
+For example, "Exposure Mode" parameter is referred as `:ExposureMode`, because the API group has `getExposureMode` and  `setExposureMode` API.
 
 
 ## Get current/available/supported values of the parameter
