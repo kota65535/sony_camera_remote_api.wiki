@@ -39,10 +39,10 @@ cam.set_parameter :PostviewImageSize, '2M'
 
 | Mode                               | Supported by          | Trigger method             | Continuous shooting speed |
 |------------------------------------|-----------------------|----------------------------|---------------------------|
-| Burst shooting                     | Action Cam            | #capture_still             | available                 |
-| Motion shot                        | Action Cam            | #capture_still             | available                 |
-| Continuous shooting                | except for Action Cam | #start_continuous_shooting | not available             |
-| Speed priority continuous shooting | except for Action Cam | #start_continuous_shooting | available                 |
+| Burst shooting                     | Action Cam            | `#capture_still`             | available                 |
+| Motion shot                        | Action Cam            | `#capture_still`             | available                 |
+| Continuous shooting                | except for Action Cam | `#start_continuous_shooting` | not available             |
+| Speed priority continuous shooting | except for Action Cam | `#start_continuous_shooting` | available                 |
 
 Burst shooting takes 10 pictures at a shot time, which is mainly supported by Action Cam.
 You must call `#change_function_to_shoot('still', 'Burst')` before shooting.
