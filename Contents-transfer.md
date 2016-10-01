@@ -112,10 +112,8 @@ Now then, here is the throughout example that transfer MP4 movies recorded in th
 
 ```ruby
 cam.change_function_to_transfer
-dates, counts = cam.get_date_list type: 'movie_mp4', date_count: 7
-dates.zip(counts).each do |date, count|
-  # Print date and its content count
-  puts "#{date['title']}, #{count}"
+dates = cam.get_date_list type: 'movie_mp4', date_count: 7
+dates.each do |date|
   # Get MP4 movies of each date
   contents = cam.get_content_list type: 'movie_mp4', date: date['title']
   # Transfer contents
