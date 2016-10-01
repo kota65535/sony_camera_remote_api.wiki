@@ -22,8 +22,8 @@ Contents transfer is divided into 3 steps:
 # Get all contents                                                                              
 contents = cam.get_content_list                                                                 
 # Get still contents created on 2016/8/1                                                        
-contents = cam.get_content_list(type: 'still', date: '20160801')                                
-# Get 3 oldest movie contents                                                                   
+contents = cam.get_content_list(type: 'still', date: '20160801')
+# Get 3 oldest movie contents
 contents = cam.get_content_list(type: ['movie_xavcs', 'movie_mp4'], 
                                 sort: 'ascending', count: 3)
 ```
