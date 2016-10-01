@@ -88,23 +88,24 @@ Following keyword arguments are available for `#transfer_contents`.
 
 For example, you can transfer 2 latest still images with small size and save as '1.JPG' and '2.JPG' to 'contents' directory by:
 
-```
+```ruby
 cam.get_content_list type: 'still', count: 2
-cam.transfer_contents contents, filenames: ['1.JPG', '2.JPG'], dir: 'contents', size: 'small'
+cam.transfer_contents contents, filenames: ['1.JPG', '2.JPG'], 
+                                dir: 'contents', size: 'small'
 ```
 
-
+Now then, here is the throughout example that gets MP4 movie files recorded in the past 7 days to 'movies' directory:
 
 ```ruby
 cam.change_function_to_transfer
-dates = cam.get_date_list type: 'still', content_count: 10
-dates.each do |date, count|
+dates, counts = cam.get_date_list type: 'movie_mp4', date_count: 7
+dates.zip(counts).each do |date, count|
   # Print date and its content count
   puts "#{date['title']}, #{count}"
-  # Get stills of each date
-  contents = cam.get_content_list type: 'still', date: date['title']
+  # Get MP4 movies of each date
+  contents = cam.get_content_list type: 'movie_mp4', date: date['title']
   # Transfer contents
-  cam.transfer_contents contents
+  cam.transfer_contents contents dir: 'movies'
 end
 ```
 
