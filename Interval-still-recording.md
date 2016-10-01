@@ -5,6 +5,7 @@ You can start *Interval still recording* by `#start_interval_recording` and then
 You need to set shoot mode by `#change_function_to_shoot('intervalstill')` before shooting.
 
 ```ruby
+cam = SonyCameraRemoteAPI::Camera.new
 cam.change_function_to_shoot 'intervalstill'
 cam.start_interval_recording
 sleep 5
