@@ -57,7 +57,7 @@ you can change the shooting speed by setting **Continuous Shooting Speed** param
 
 *Continuous shooting* continues to take a number of pictures as you like in short intervals.
 You can start it by `#start_continous_shooting`, and then stop by `#stop_continous_shooting`.
-You need to set shooting mode by `#change_function_to_shoot('still', 'Continuous') before shooting.
+You need to set shooting mode by `#change_function_to_shoot('still', 'Continuous')` before shooting.
 
 ```ruby
 cam.change_function_to_shoot 'still', 'Continuous'
