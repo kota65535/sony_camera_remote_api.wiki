@@ -1,18 +1,21 @@
 ## Interval still recording
 
-This is so called 'Time-lapse' shooting. Inteval still recording can be started by `#start_interval_recording`, and then it continues to take pictures by a fixed interval until it is stopped by `#stop_interval_recording`. You must call `#change_function_to_shoot('intervalstill')` before shooting.
+This is so called *Time-lapse* shooting procedure, which captures still images continuously in the fixed interval.
+You can start it by `#start_interval_recording` and then stop by `#stop_interval_recording`.
+You need to set shoot mode by `#change_function_to_shoot('intervalstill')` before shooting.
 
 ```ruby
 cam.change_function_to_shoot 'intervalstill'
 cam.start_interval_recording
 sleep 5
-filenames = cam.stop_interval_recording transfer: true, prefix: 'TEST', dir: 'image'
+filenames = cam.stop_interval_recording transfer: true, prefix: 'TEST', dir: 'images'
 ```
 
-Transferring images is also disabled by default, as well as Continuous shooting.
-You can use `prefix` and `dir` keyword arguments as well as Burst Shooting.
+Note that transfer is disabled by default, due to the large file size.
+Keyword arguments `prefix` and `dir` are also available as well as *Continuous shooting*.
 
-You can change the interval time by setting +Interval time+ parameter. For example, this set interval time to 2 secounds.
+The one of the important parameter is **Interval Time**, that is referred as `:IntervalTime`.
+For example, you can set interval time to 2 seconds by:
 
 ```
 cam.set_parameter :IntervalTime, '2'
