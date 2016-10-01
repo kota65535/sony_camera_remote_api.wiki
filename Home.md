@@ -15,7 +15,7 @@
     * [Contents Transfer](Contents transfer)
     * [Liveview Streaming](Liveview streaming)
     * [Zoom and focus]
-* [Using sonycam CLI](Using sonycam CLI)
+* [Using Sony Remote Camera CLI](Using Sony Remote Camera CLI)
 * Advanced topics
     * [Shoot modes and available APIs](Shoot modes and available APIs)
     * [Auto reconnection]
