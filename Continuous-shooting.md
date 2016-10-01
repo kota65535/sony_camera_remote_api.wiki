@@ -2,12 +2,12 @@
 There are 4 types of **Continuous Shooting Mode**.
 
 
-| **Continuous Shooting Mode**       | Supported by          | Trigger method               | **Continuous shooting speed** |
-|------------------------------------|-----------------------|------------------------------|---------------------------|
-| Burst shooting                     | Action Cam            | `#capture_still`             | available                 |
-| Motion shot                        | Action Cam            | `#capture_still`             | available                 |
-| Continuous shooting                | except for Action Cam | `#start_continuous_shooting` | not available             |
-| Speed priority continuous shooting | except for Action Cam | `#start_continuous_shooting` | available                 |
+| **Continuous Shooting Mode** | Supported by          | Trigger method               | **Continuous shooting speed** |
+|------------------------------|-----------------------|------------------------------|-------------------------------|
+| Burst                        | Action Cam            | `#capture_still`             | available                     |
+| MotionShot                   | Action Cam            | `#capture_still`             | available                     |
+| Continuous                   | except for Action Cam | `#start_continuous_shooting` | not available                 |
+| Spd Priority Cont.           | except for Action Cam | `#start_continuous_shooting` | available                     |
 
 ## Burst shooting
 
