@@ -3,6 +3,7 @@ If your camera does not support Continuous Shooting Mode, just call `#change_fun
 You can perform a single shooting by `#capture_still` method as following:
 
 ```ruby
+cam = SonyCameraRemoteAPI::Camera.new
 cam.change_function_to_shoot 'still', 'Single'
 filename = cam.capture_still
 puts filename		#=> 'DSC_xxxx.JPG'
