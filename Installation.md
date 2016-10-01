@@ -12,4 +12,4 @@ Or install it yourself as:
 
     $ gem install sony_camera_remote_api
 
-[Sony Camera Remote CLI](Using Sony Camera Remote CLI) is also installed as an executable file.
+[Sony Camera Remote CLI](Using Sony Camera Remote CLI) is also installed as an executable file **`sonycam`**.
