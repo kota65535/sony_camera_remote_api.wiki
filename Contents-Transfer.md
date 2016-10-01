@@ -18,13 +18,14 @@ Contents transfer is divided into 3 steps:
 
 `type` allows to be a list of types, such as `['movie_xavcs', 'movie_mp4']`.
 
-```
+```ruby
 # Get all contents                                                                              
 contents = cam.get_content_list                                                                 
 # Get still contents created on 2016/8/1                                                        
 contents = cam.get_content_list(type: 'still', date: '20160801')                                
 # Get 3 oldest movie contents                                                                   
-contents = cam.get_content_list(type: ['movie_xavcs', 'movie_mp4'], sort: 'ascending', count: 3)
+contents = cam.get_content_list(type: ['movie_xavcs', 'movie_mp4'], 
+                                sort: 'ascending', count: 3)
 ```
 
 ### Getting list of dates and content counts
@@ -39,7 +40,7 @@ Following options are available.
 | date_count    | Number of date to get.                                   | All dates        |
 | content_count | Number of minimum contents of a date                     | All contents     |
 
-```
+```ruby
 # Get all dates and the number of contents of the date
 dates = cam.get_date_list
 # Get 5 newest dates that contains at least one XAVC-S movie content.
