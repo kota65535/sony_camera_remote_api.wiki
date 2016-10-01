@@ -5,15 +5,15 @@
 * [Installation](Installation)
 * [Supported APIs](Supported APIs)
 * Tutorials
-    * [Connect your camera](Connect your camera)
-    * [Capturing still images](Capturing still images)
-        * [Single shooting](Single shooting)
-        * [Continuous shooting](Continuous shooting)
-        * [Interval still recording](Interval still recording)
-    * [Recording movies](Record movies)
-    * [Contents transfer](Contents transfer)
-    * [Accessing parameters](Accessing parameters)
-    * [Liveview streaming](Liveview streaming)
+    * [Connect Your Camera](Connect your camera)
+    * Capturing Still Images
+        * [Single Shooting](Single shooting)
+        * [Continuous Shooting](Continuous shooting)
+        * [Interval Still Recording](Interval still recording)
+    * [Recording Movies](Record movies)
+    * [Contents Transfer](Contents transfer)
+    * [Accessing Parameters](Accessing parameters)
+    * [Liveview Streaming](Liveview streaming)
     * [Zoom and focus]
 * [Using sonycam CLI]
 * Advanced topics
