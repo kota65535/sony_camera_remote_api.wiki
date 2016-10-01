@@ -51,7 +51,7 @@ dates, counts = cam.get_date_list(type: 'still', content_count: 10)
 dates.zip(counts).each do |date, count|
   puts "#{date['title']}"         # Actual date formatted as 'YYYYMMdd' 
   puts "#{date['contentKind']}"	  # Always 'directory'
-  puts count			  # The content count
+  puts count                      # The content count
 end
 ```
 
@@ -79,6 +79,13 @@ contents = cam.get_content_list(type: 'still', date: '20160801')
 # Get 3 oldest movie contents
 contents = cam.get_content_list(type: ['movie_xavcs', 'movie_mp4'], 
                                 sort: 'ascending', count: 3)
+
+contents.each do |c|
+  puts c['content']['original'][0]['fileName']    # File name of contents
+  puts c['contentKind']                           # Kind of contents, 'still', 'movie_mp4' or 'movie_xavcs'
+  puts c['createdTime']                           # Created time of contents in ISO8610 format
+  puts c['content']['original'][0]['url']         # Content URI
+end
 ```
 
 ## Transfer contents
