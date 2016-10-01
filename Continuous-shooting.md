@@ -1,8 +1,8 @@
-Continuous shooting is the one of the most complicated function of Sony cameras.
-There are 4 types of continuous shooting mode.
+*Continuous shooting* is the one of the most complicated function of Sony cameras.
+There are 4 types of **Continuous Shooting Mode**.
 
 
-| Continuous shooting mode           | Supported by          | Trigger method               | Continuous shooting speed |
+| **Continuous Shooting Mode**       | Supported by          | Trigger method               | **Continuous shooting speed** |
 |------------------------------------|-----------------------|------------------------------|---------------------------|
 | Burst shooting                     | Action Cam            | `#capture_still`             | available                 |
 | Motion shot                        | Action Cam            | `#capture_still`             | available                 |
