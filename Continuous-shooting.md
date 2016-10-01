@@ -12,16 +12,16 @@ There are 4 types of continuous shooting mode.
 ## Burst shooting
 
 Burst shooting takes 10 pictures at a shot time, which is mainly supported by Action Cam.
-You must call `#change_function_to_shoot('still', 'Burst')` before shooting.
+You need to set shoot mode by `#change_function_to_shoot('still', 'Burst')` before shooting.
 
 ```ruby
 cam.change_function_to_shoot 'still', 'Burst'
-filenames = cam.capture_zstill
+filenames = cam.capture_still
 puts filename		#=> ['DSC_xxxx.JPGe', 'DSC_yyyy.JPG', 'DSC_zzzz.JPG' ... ] 
 ```
 
 You can specify the prefix of saved image files by `prefix` keyword argument.
-Then sequential number is appended to the prefix for each file, which is like "<prefix>_0.JPG", "<prefix>_1.JPG".
+Then sequential number is appended to the prefix for each file, which are like "<prefix>_0.JPG", "<prefix>_1.JPG".
 
 ```ruby
 filenames = cam.capture_still prefix: 'TEST', dir: 'images'
@@ -30,28 +30,36 @@ puts filename		#=> ['TEST_0.JPG', 'TEST_1.JPG', 'TEST_2.JPG' ... ]
 
 If the file is already exists, the next sequential number is used (not overwritten).
 
-You can change the shooting speed of Burst shooting by setting +Continuous shooting speed+ parameter. For example, This makes Burst shooting by 10 fps in 1 second:
+In Burst shooting, you can change the shooting speed by setting **Continuous Shooting Speed** parameter, which is referred as `:ContShootingSpeed`. 
+For example, you can set shooting speed to 10 fps (1 second) by:
 
 ```ruby
 cam.set_parameter :ContShootingSpeed, '10fps 1sec'
 ```
 
+
 ## Motion shot
 
-Motion Shot takes 10 pictures like Burst shooting, but they are combined into one picture rendering the object's movement.
-You must call `#change_function_to_shoot('still', 'MotionShot')` before shooting.
+Motion Shot takes 10 pictures, and combine them into one picture rendering the object's movement trajectory.
+You need to set shoot mode by `#change_function_to_shoot('still', 'MotionShot')` before shooting.
 
 ```ruby
 cam.change_function_to_shoot 'still', 'MotionShot'
-filename = cam.capture_still
+filename = cam.capture_still filename: 'TEST.JPG', dir: 'images'
 puts filename		#=> 'DSC_xxxx.JPG'
 ```
 
-You can use `filename` and `dir` keyword arguments as well as Single Shooting. And also, +Continuous shooting speed+ parameter can be used to change the intervals in the movement trajectory. 
+Note that `filename` keyword argument is available, not `prefix`.
+you can change the shooting speed by setting **Continuous Shooting Speed** parameter as well as Burst shooting, that lead to change the frame intervals in the movement trajectory.
+
 
 ## Continuous shooting
 
-Continuous Shooting can be started by `#start_continous_shooting`, and then it continues to take pictures until it is stopped by `#stop_continous_shooting`. You must call `#change_function_to_shoot('still', 'Continuous')` or  `#change_function_to_shoot('still', 'Spd Priority Cont.')` before shooting.
+*Continuous shooting* continues to take a number of pictures as you like in short intervals.
+You can start it by `#start_continous_shooting`, and then stop by `#stop_continous_shooting`.
+You need to set shooting mode by `#change_function_to_shoot('still', 'Continuous') before shooting.
+
+Continuous Shooting can be started by `#start_continous_shooting`, and then it continues to take pictures until it is stopped by  You must call ` or  `#change_function_to_shoot('still', 'Spd Priority Cont.')` before shooting.
 
 ```ruby
 cam.change_function_to_shoot 'still', 'Continuous'
@@ -61,5 +69,7 @@ filenames = cam.stop_continuous_shooting transfer: true, prefix: 'TEST', dir: 'i
 puts filename		#=> ['TEST_0.JPG', 'TEST_1.JPG', 'TEST_2.JPG' ... ]
 ```
 
-Note that `transfer: true` keyword argument is given to `#stop_continuous_shooting`, because it does not transfer pictures by default for the reason of the transfer time.
-You can use `prefix` and `dir` keyword arguments as well as Burst Shooting.
+Note that transfer is disabled by default, due to the possibility of large transfer size.
+Keyword argument `prefix` and `dir` are available as well as Burst Shooting.
+
+
