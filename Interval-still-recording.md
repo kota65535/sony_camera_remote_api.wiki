@@ -1,7 +1,7 @@
 ## Interval still recording
 
 This is so called *Time-lapse* shooting procedure, which captures still images continuously in the fixed interval.
-You can start it by `#start_interval_recording` and then stop by `#stop_interval_recording`.
+You can start *Interval still recording* by `#start_interval_recording` and then stop by `#stop_interval_recording`.
 You need to set shoot mode by `#change_function_to_shoot('intervalstill')` before shooting.
 
 ```ruby
