@@ -11,7 +11,7 @@
         * [Continuous shooting](Continuous shooting)
         * [Interval still recording](Interval still recording)
     * [Recording movies](Record movies)
-    * [Manipulate contents]
+    * [Contents Transfer](Contents Transfer)
     * [Accessing parameters](Accessing parameters)
     * [Stream liveview images]
     * [Zoom and focus]
