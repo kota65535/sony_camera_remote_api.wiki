@@ -4,13 +4,13 @@
 
 * [Installation](Installation)
 * [Supported APIs](Supported APIs)
-* Tutorials
+* **Tutorials**
     * [Connect Your Camera](Connect your camera)
     * [Changing Parameters](Accessing parameters)
-    * Capturing Still Images
-        * [Single Shooting](Single shooting)
-        * [Continuous Shooting](Continuous shooting)
-        * [Interval Still Recording](Interval still recording)
+    * **Capturing Still Images**
+        - [Single Shooting](Single shooting)
+        - [Continuous Shooting](Continuous shooting)
+        - [Interval Still Recording](Interval still recording)
     * [Recording Movies](Record movies)
     * [Contents Transfer](Contents transfer)
     * [Liveview Streaming](Liveview streaming)
