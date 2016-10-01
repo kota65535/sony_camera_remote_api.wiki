@@ -12,7 +12,8 @@ Contents transfer is divided into 4 steps:
 You have to change **Camera Function** to 'Contents Transfer' before handling contents.
 You can do it by calling `#change_function_to_transfer`.
 
-```
+```ruby
+cam = SonyCameraRemoteAPI::Camera.new
 cam.change_function_to_transfer
 ```
 
