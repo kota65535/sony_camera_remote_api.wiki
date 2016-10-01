@@ -9,7 +9,7 @@ cam.stop_movie_recording
 
 You can specify the name of the saved movie file and directory by `filename` and `dir` keyword argument.
 
-```
+```ruby
 cam.start_movie_recording
 sleep 10
 cam.stop_movie_recording filename: 'TEST.MP4', dir: 'movies'
@@ -35,6 +35,6 @@ The keyword argument `filename` and `dir` are also available.
 The one of the important parameters is **Loop Recording Time**, that is referred as `:LoopRecTime`.
 For example, you can set loop recording time to 60 minute by:
 
-```
+```ruby
 cam.set_parameter `:LoopRecTime`, '60'
 ```
