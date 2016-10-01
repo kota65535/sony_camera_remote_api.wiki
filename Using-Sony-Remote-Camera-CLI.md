@@ -1,5 +1,5 @@
 **Sony Camera Remote CLI** is a command line interface to perform remote shooting using Sony cameras.
-It is bundled with `sony_camera_remote_api` gem, and can be invoked by `sonycam` command.
+It is bundled with `sony_camera_remote_api` gem, and can be invoked by **`sonycam`** command.
 It has following subcommands.
 
 | Subcommand | Description                 |
