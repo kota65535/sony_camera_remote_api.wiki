@@ -27,8 +27,8 @@ For example, "Exposure Mode" parameter is referred as `:ExposureMode`, because t
 
 ```ruby
 cam = SonyCameraRemoteAPI::Camera.new
-value = cam.get_parameter :ZoomSetting
-puts value
+value = cam.get_current :ZoomSetting
+puts "current value   : #{result[:current]}"
 ```
 
 ## Get current/available/supported values
@@ -37,13 +37,15 @@ puts value
 
 ```ruby
 values = cam.get_parameter :ZoomSetting
-puts values[:current]
+puts "current value   : #{result[:current]}"
+puts "available values: #{result[:available]}"
+puts "supported values: #{result[:supported]}"
 ```
 
 Here the difference of available values and supported values:
 
-* Available values: are the values that can be set now.
-* Supported values: are all possible values of the parameter.
+* Available values: Values that can be set now.
+* Supported values: All possible values of the parameter.
 
 So, the number of available values can be smaller than that of supported values for some reasons.
 
