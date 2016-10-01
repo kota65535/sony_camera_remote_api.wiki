@@ -1,6 +1,7 @@
 You can start recording movie by `#start_movie_recording` and stop by `#stop_movie_recording`.
 
 ```ruby
+cam = SonyCameraRemoteAPI::Camera.new
 cam.start_movie_recording
 sleep 10
 cam.stop_movie_recording
