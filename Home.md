@@ -13,7 +13,7 @@
     * [Recording movies](Record movies)
     * [Contents transfer](Contents transfer)
     * [Accessing parameters](Accessing parameters)
-    * [Liveview streaming]
+    * [Liveview streaming](Liveview streaming)
     * [Zoom and focus]
 * [Using sonycam CLI]
 * Advanced topics
