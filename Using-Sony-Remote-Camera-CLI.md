@@ -12,4 +12,7 @@ It has following subcommands.
 | contents   | Transfer contents           |
 | shelf      | Manage camera connections   |
 
-See help of each command by `sonycam help <COMMAND>` for more detail.
+Each shooting command supports rich options to change almost parameters.
+You can see the current/available/supported values of multiple parameters at once by `--setting` option.
+
+For more detail, see the help of each command by `sonycam help <COMMAND>`.
