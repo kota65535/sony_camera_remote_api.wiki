@@ -11,9 +11,9 @@ Contents transfer is divided into 3 steps:
 
 | Argument   | Usage                                                    | If not specified |
 |------------|----------------------------------------------------------|------------------|
-| `type`     | Type of contents. 'still', 'movie_mp4' or 'movie_xavcs'. | All types        |
-| `date`     | Creation date in the format of 'YYYYMMDD'.               | All dates        |
-| `sort`     | Sort order. 'descending' or 'ascending'.                 | descending       |
+| `type`     | Type of contents. `still`, `movie_mp4` or `movie_xavcs`. | All types        |
+| `date`     | Creation date in the format of `YYYYMMDD`.               | All dates        |
+| `sort`     | Sort order. `descending` or `ascending`.                 | descending       |
 | `count`    | Number of contents to get.                               | All contents     |
 
 `type` allows to be a list of types, such as `['movie_xavcs', 'movie_mp4']`.
