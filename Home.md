@@ -11,9 +11,9 @@
         * [Continuous shooting](Continuous shooting)
         * [Interval still recording](Interval still recording)
     * [Recording movies](Record movies)
-    * [Contents Transfer](Contents Transfer)
+    * [Contents transfer](Contents transfer)
     * [Accessing parameters](Accessing parameters)
-    * [Stream liveview images]
+    * [Liveview streaming]
     * [Zoom and focus]
 * [Using sonycam CLI]
 * Advanced topics
