@@ -14,7 +14,7 @@ sleep 10
 cam.stop_movie_recording filename: 'TEST.MP4', dir: 'movies'
 ```
 
-In this example, transferred movie is saved as 'TEST.MP4' in the 'movies' directory. 
+In this example above, transferred movie is saved as 'TEST.MP4' in the 'movies' directory. 
 If 'TEST.MP4' already exists, it will be overwritten.
 
 
