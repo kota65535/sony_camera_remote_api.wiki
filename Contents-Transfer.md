@@ -35,7 +35,7 @@ Following options are available for `#get_date_list`.
 
 Values to be returned are two arrays:
 
-* An array of dates formatted as 'YYYYMMdd'
+* An array of `Hash` objects of date information. You can get the actual date of 'YYYYMMdd' format by `'title'` key.
 * An array of content counts of the associated date.
 
 Here are examples:
