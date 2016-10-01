@@ -24,18 +24,12 @@ Recent Action Cam models support loop recording. It records a movie continuously
 with the newest in the fixed recording time. You can start it by `#start_loop_recording` and stop by `#stop_loop_recording`.
 
 ```ruby
-cam.start_movie_recording
+cam.start_loop_recording
 sleep 10*60
-cam.stop_movie_recording
+cam.stop_loop_recording filename: 'TEST.MP4', dir: 'movies'
 ```
 
 The keyword argument `filename` and `dir` are also available.
-
-```
-cam.start_movie_recording
-sleep 10*60
-cam.stop_movie_recording filename: 'TEST.MP4', dir: 'movies'
-```
 
 The one of the important parameters is **Loop Recording Time**, that is referred as `:LoopRecTime`.
 For example, you can set loop recording time to 60 minute by:
@@ -43,4 +37,3 @@ For example, you can set loop recording time to 60 minute by:
 ```
 cam.set_parameter `:LoopRecTime`, '60'
 ```
-
