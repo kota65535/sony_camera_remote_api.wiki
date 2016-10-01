@@ -7,7 +7,7 @@ Contents transfer is divided into 4 steps:
 4. Transfer contents to your client PC by `#transfer_contents` giving the list of contents.
 
 
-## Change **Camera Function**
+## Change camera function
 
 You have to change **Camera Function** to 'Contents Transfer' before handling contents.
 You can do it by calling `#change_function_to_transfer`.
