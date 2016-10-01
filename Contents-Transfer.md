@@ -1,5 +1,5 @@
-You can always access to the contents recorded in the camera storage.
-Contents transfer is divided into 3 steps:
+If your camera supports **Contents Transfer** API group, you can transfer the contents recorded in the camera storage to your client PC.
+Contents transfer is divided into 4 steps:
 
 1. Change **Camera Function** by `#change_function_to_transfer`
 2. [Optional] Get a list of dates and content counts by `#get_date_list`.
