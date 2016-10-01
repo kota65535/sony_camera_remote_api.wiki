@@ -26,6 +26,7 @@ For example, "Exposure Mode" parameter is referred as `:ExposureMode`, because t
 `#get_current` takes parameter name symbol as an argument, and then returns the current value of the parameter.
 
 ```ruby
+cam = SonyCameraRemoteAPI::Camera.new
 value = cam.get_parameter :ZoomSetting
 puts value
 ```
