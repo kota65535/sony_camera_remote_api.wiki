@@ -94,7 +94,7 @@ cam.transfer_contents contents, filenames: ['1.JPG', '2.JPG'],
                                 dir: 'contents', size: 'small'
 ```
 
-Now then, here is the throughout example that gets MP4 movie files recorded in the past 7 days to 'movies' directory:
+Now then, here is the throughout example that transfer MP4 movies recorded in the past 7 days to 'movies' directory:
 
 ```ruby
 cam.change_function_to_transfer
