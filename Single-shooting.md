@@ -22,7 +22,7 @@ puts filename		#=> 'TEST.JPG'
 
 In some cases, you may not need to get high pixel images as original ones saved in the camera storage.
 You can get compressed images transferred by setting *Postview Image Size* parameter.
-In this example, *Postview Image Size* is set to 2 Mega pixels, which is much faster to be transferred than original size.
+In this example, **Postview Image Size** is set to 2 Mega pixels, which is much faster to be transferred than original size.
 
 ```ruby
 cam.set_parameter :PostviewImageSize, '2M'
