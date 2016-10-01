@@ -17,7 +17,7 @@ You need to set shoot mode by `#change_function_to_shoot('still', 'Burst')` befo
 ```ruby
 cam.change_function_to_shoot 'still', 'Burst'
 filenames = cam.capture_still
-puts filename		#=> ['DSC_xxxx.JPGe', 'DSC_yyyy.JPG', 'DSC_zzzz.JPG' ... ] 
+puts filename		#=> ['DSC_xxxx.JPG', 'DSC_yyyy.JPG', 'DSC_zzzz.JPG' ... ] 
 ```
 
 You can specify the prefix of saved image files by `prefix` keyword argument.
