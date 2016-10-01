@@ -43,16 +43,16 @@ Here are examples:
 
 ```ruby
 # Get all dates and content counts of the associated date.
-dates, counts = cam.get_date_list
-# Get 5 newest dates that contains at least one XAVC-S movie content.
-dates, counts = cam.get_date_list(type: 'movie_xavcs', date_count: 5)
-# Get all dates that contains at least 10 still contents.
-dates, counts = cam.get_date_list(type: 'still', content_count: 10)
+dates = cam.get_date_list
+# Get 5 newest dates that contains XAVC-S movie contents.
+dates = cam.get_date_list(type: 'movie_xavcs', date_count: 5)
+# Get dates until the sum of still contents of each date exceeds 100.
+dates = cam.get_date_list(type: 'still', content_count: 100)
 
-dates.zip(counts).each do |date, count|
-  puts "#{date['title']}"         # Actual date formatted as 'YYYYMMdd' 
-  puts "#{date['contentKind']}"	  # Always 'directory'
-  puts count                      # The content count
+dates.each do |date|
+  puts "date: #{date['title']}"                # Date in the format 'YYYYMMdd'
+  puts "count: #{date['contentCount']}"        # Content count
+  puts "contentKind: #{date['contentKind']}"   # Content kind (always 'directory' in this case) 
 end
 ```
 
