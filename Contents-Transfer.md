@@ -47,6 +47,12 @@ dates, counts = cam.get_date_list
 dates, counts = cam.get_date_list(type: 'movie_xavcs', date_count: 5)
 # Get all dates that contains at least 10 still contents.
 dates, counts = cam.get_date_list(type: 'still', content_count: 10)
+
+dates.zip(counts).each do |date, count|
+  puts "#{date['title']}"         # Actual date formatted as 'YYYYMMdd' 
+  puts "#{date['contentKind']}"	  # Always 'directory'
+  puts count			  # The content count
+end
 ```
 
 
