@@ -15,6 +15,7 @@ There are 4 types of **Continuous Shooting Mode**.
 You need to set shoot mode by `#change_function_to_shoot('still', 'Burst')` before shooting.
 
 ```ruby
+cam = SonyCameraRemoteAPI::Camera.new
 cam.change_function_to_shoot 'still', 'Burst'
 filenames = cam.capture_still
 puts filename		#=> ['DSC_xxxx.JPG', 'DSC_yyyy.JPG', 'DSC_zzzz.JPG' ... ] 
