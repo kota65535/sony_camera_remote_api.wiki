@@ -71,3 +71,6 @@ Note that transfer is disabled by default, due to the possibility of large trans
 Keyword argument `prefix` and `dir` are available as well as *Burst Shooting*.
 
 
+## Speed priority continuous shooting
+
+Coming soon...
