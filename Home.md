@@ -3,7 +3,7 @@
 ## Navigation
 
 * [Installation](Installation)
-* [Compatible Cameras with each APIs](Compatible Cameras with each APIs)
+* [Supported APIs for Each Compatible Camera](Supported APIs for Each Compatible Camera)
 * **Tutorials**
     * [Connect Your Camera](Connect your camera)
     * [Changing Parameters](Accessing parameters)
