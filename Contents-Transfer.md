@@ -2,21 +2,68 @@ You can always access to the contents recorded in the camera storage.
 Contents transfer is divided into 3 steps:
 
 1. Change **Camera Function** by `#change_function_to_transfer`
-2. Get a list of content information by `#get_content_list`.
-3. Transfer contents to your client PC by `#transfer_contents` giving the list of contents.
+2. [Optional] Get a list of dates and content counts by `#get_date_list`.
+3. Get a list of content information by `#get_content_list`.
+4. Transfer contents to your client PC by `#transfer_contents` giving the list of contents.
 
-## Getting content information
 
-`#get_content_list` can be used with many searching options as listed below.
+## Change **Camera Function**
+
+You have to change **Camera Function** to 'Contents Transfer' before handling contents.
+You can do it by calling `#change_function_to_transfer`.
+
+```
+cam.change_function_to_transfer
+```
+
+When you want to perform shooting again, don't forget to call `#change_function_to_shoot` to restore the function.
+
+
+## [Optional] Get a list of dates and content counts
+
+This step is only needed if you want to search contents by dates.
+If you want some contents of specific date, you should get the list of dates and content counts by `#get_date_list` to confirm the existence of contents.
+You can also narrow down dates by specifying the type of contents.
+Following options are available for `#get_date_list`.
+
+| Argument      | Usage                                                    | If not specified |
+|---------------|----------------------------------------------------------|------------------|
+| type          | Type of contents. 'still', 'movie_mp4' or 'movie_xavcs'. | All types        |
+| sort          | Sort order. 'descending' or 'ascending'.                 | `descending`     |
+| date_count    | Number of date to get.                                   | All dates        |
+| content_count | Number of contents to get.                               | All contents     |
+
+Values to be returned are two arrays:
+
+* An array of dates formatted as 'YYYYMMdd'
+* An array of content counts of the associated date.
+
+Here are examples:
+
+```ruby
+# Get all dates and content counts of the associated date.
+dates, counts = cam.get_date_list
+# Get 5 newest dates that contains at least one XAVC-S movie content.
+dates, counts = cam.get_date_list(type: 'movie_xavcs', date_count: 5)
+# Get all dates that contains at least 10 still contents.
+dates, counts = cam.get_date_list(type: 'still', content_count: 10)
+```
+
+
+## Get a list of content information
+
+Content information is a `Hash` object that contains the information of the content, e.g. filename, created time, URI and so on. 
+It can be obtained by `#get_content_list`, which has many options for searching contents as listed below.
 
 | Argument   | Usage                                                    | If not specified |
 |------------|----------------------------------------------------------|------------------|
 | `type`     | Type of contents. `still`, `movie_mp4` or `movie_xavcs`. | All types        |
 | `date`     | Creation date in the format of `YYYYMMDD`.               | All dates        |
-| `sort`     | Sort order. `descending` or `ascending`.                 | descending       |
+| `sort`     | Sort order. `descending` or `ascending`.                 | `descending`     |
 | `count`    | Number of contents to get.                               | All contents     |
 
 `type` allows to be a list of types, such as `['movie_xavcs', 'movie_mp4']`.
+Here are examples:
 
 ```ruby
 # Get all contents
@@ -28,25 +75,37 @@ contents = cam.get_content_list(type: ['movie_xavcs', 'movie_mp4'],
                                 sort: 'ascending', count: 3)
 ```
 
-### Getting list of dates and content counts
+## Transfer contents
 
-By `#get_date_list`, you can get or search dates and the number of contents of the date.
-Following options are available.
+After obtaining content informations, you can transfer them by `#transfer_contents` giving the content informations.
+Following keyword arguments are available for `#transfer_contents`.
 
-| Argument      | Usage                                                    | If not specified |
-|---------------|----------------------------------------------------------|------------------|
-| type          | Type of contents. 'still', 'movie_mp4' or 'movie_xavcs'. | All types        |
-| sort          | Sort order. 'descending' or 'ascending'.                 | descending       |
-| date_count    | Number of date to get.                                   | All dates        |
-| content_count | Number of minimum contents of a date                     | All contents     |
+| Argument  | Class         | Usage                                                                                                       |
+|-----------|---------------|-------------------------------------------------------------------------------------------------------------|
+| filenames | Array<String> | Filenames, which the contents are saved as                                                                  |
+| dir       | String        | Directory where the contents are saved                                                                      |
+| size      | String        | Size of contents (only available for 'still' type contents). 'original',   'large', 'small' or 'thumbnail'. |
+
+For example, you can transfer 2 latest still images with small size and save as '1.JPG' and '2.JPG' to 'contents' directory by:
+
+```
+cam.get_content_list type: 'still', count: 2
+cam.transfer_contents contents, filenames: ['1.JPG', '2.JPG'], dir: 'contents', size: 'small'
+```
+
+
 
 ```ruby
-# Get all dates and the number of contents of the date
-dates = cam.get_date_list
-# Get 5 newest dates that contains at least one XAVC-S movie content.
-dates = cam.get_date_list(type: 'movie_xavcs', date_count: 5)
-# Get all dates that contains at least 10 still contents.
-dates = cam.get_date_list(type: 'still', content_count: 10)
+cam.change_function_to_transfer
+dates = cam.get_date_list type: 'still', content_count: 10
+dates.each do |date, count|
+  # Print date and its content count
+  puts "#{date['title']}, #{count}"
+  # Get stills of each date
+  contents = cam.get_content_list type: 'still', date: date['title']
+  # Transfer contents
+  cam.transfer_contents contents
+end
 ```
 
 
