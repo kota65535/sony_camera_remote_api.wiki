@@ -3,7 +3,7 @@
 ## Navigation
 
 * [Installation](Installation)
-* [Supported APIs and Compatible Cameras](Supported APIs and Compatible Cameras)
+* [Compatible Cameras with each APIs](Compatible Cameras with each APIs)
 * **Tutorials**
     * [Connect Your Camera](Connect your camera)
     * [Changing Parameters](Accessing parameters)
@@ -17,6 +17,6 @@
     * [Zoom and focus]
 * [Using Sony Camera Remote CLI](Using Sony Camera Remote CLI)
 * **Advanced topics**
-    * [Shoot modes and available APIs](Shoot modes and available APIs)
+    * [Available APIs in Each Shoot Mode](Available APIs in Each Shoot Mode)
     * [Auto reconnection]
     * [Calling raw APIs]
