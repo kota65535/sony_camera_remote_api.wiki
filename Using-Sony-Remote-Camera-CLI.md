@@ -11,3 +11,5 @@ It has following subcommands.
 | looprec    | Do loop recording           |
 | contents   | Transfer contents           |
 | shelf      | Manage camera connections   |
+
+See help of each command by `sonycam help <COMMAND>` for more detail.
