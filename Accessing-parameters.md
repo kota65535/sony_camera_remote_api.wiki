@@ -59,7 +59,7 @@ If the value is set successfuly, `result[:current]` is the new value and `result
 If the new value and old value are equal, `result[:old]` is set `nil`.
 
 ```ruby
-result = cam.set_parameter :PostviewImageSize, 'HQ'
+result = cam.set_parameter :MovieFileFormat, 'MP4'
 if result[:old]
   puts "The value is changed from '#{result[:old]}' to '#{result[:current]}'."
 else
