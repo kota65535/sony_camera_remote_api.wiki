@@ -24,13 +24,14 @@ For example, "Exposure Mode" parameter is referred as `:ExposureMode`, because t
 ## Get current values
 
 `#get_current` takes parameter name symbol as an argument, and then returns the current value of the parameter.
-For example, you can get current value of **Movie Quality** by:
+For example, you can get current value of **Postview Image Size** by:
 
 ```ruby
 cam = SonyCameraRemoteAPI::Camera.new
 value = cam.get_current :PostviewImageSize
-puts "current value   : #{result[:current]}"
+puts "current value   : #{result[:current]}"     #=> 'Original' or '2M', maybe.
 ```
+
 
 ## Get current/available/supported values
 
@@ -40,15 +41,14 @@ Here are the difference of available values and supported values:
 * Available values: Values that can be set currently.
 * Supported values: All possible values of the parameter.
 
-The number of available values can be smaller than supported values depending on the status of the camera.
-
-For example, you can get current/available/supported values of **Movie Quality** by:
+The number of available values can be smaller than supported values depending on the state of the camera.
+For example, some Action Cam cannot set **Postview Image Size** to 'Original' if a SD card is not inserted.
 
 ```ruby
 values = cam.get_parameter :PostviewImageSize
-puts "current value   : #{result[:current]}"
-puts "available values: #{result[:available]}"
-puts "supported values: #{result[:supported]}"
+puts "current value   : #{result[:current]}"      #=> '2M'
+puts "available values: #{result[:available]}"    #=> ['2M']
+puts "supported values: #{result[:supported]}"    #=> ['2M', 'Original']
 ```
 
 
