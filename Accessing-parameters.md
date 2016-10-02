@@ -27,7 +27,7 @@ For example, "Exposure Mode" parameter is referred as `:ExposureMode`, because t
 
 ```ruby
 cam = SonyCameraRemoteAPI::Camera.new
-value = cam.get_current :ZoomSetting
+value = cam.get_current :MovieQuality
 puts "current value   : #{result[:current]}"
 ```
 
@@ -36,7 +36,7 @@ puts "current value   : #{result[:current]}"
 `#get_parameter` takes parameter name symbol as an argument, and returns the hash of current/available/supported values of the parameter. 
 
 ```ruby
-values = cam.get_parameter :ZoomSetting
+values = cam.get_parameter :MovieQuality
 puts "current value   : #{result[:current]}"
 puts "available values: #{result[:available]}"
 puts "supported values: #{result[:supported]}"
@@ -57,7 +57,7 @@ If the value is set successfuly, `result[:current]` is the new value and `result
 If the new value and old value are equal, `result[:old]` is set `nil`.
 
 ```ruby
-result = cam.set_parameter :FlashMode, 'slowSync'
+result = cam.set_parameter :MovieQuality, 'HQ'
 if result[:old]
   puts "The value is changed from '#{result[:old]}' to '#{result[:current]}'."
 else
