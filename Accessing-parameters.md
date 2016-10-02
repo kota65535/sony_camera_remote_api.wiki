@@ -24,30 +24,32 @@ For example, "Exposure Mode" parameter is referred as `:ExposureMode`, because t
 ## Get current values
 
 `#get_current` takes parameter name symbol as an argument, and then returns the current value of the parameter.
+For example, you can get current value of **Movie Quality** by:
 
 ```ruby
 cam = SonyCameraRemoteAPI::Camera.new
-value = cam.get_current :MovieQuality
+value = cam.get_current :PostviewImageSize
 puts "current value   : #{result[:current]}"
 ```
 
 ## Get current/available/supported values
 
-`#get_parameter` takes parameter name symbol as an argument, and returns the hash of current/available/supported values of the parameter. 
+`#get_parameter` takes parameter name symbol as an argument, and returns a `Hash` object with not only the current value but also available and supported values.
+Here are the difference of available values and supported values:
+
+* Available values: Values that can be set currently.
+* Supported values: All possible values of the parameter.
+
+The number of available values can be smaller than supported values depending on the status of the camera.
+
+For example, you can get current/available/supported values of **Movie Quality** by:
 
 ```ruby
-values = cam.get_parameter :MovieQuality
+values = cam.get_parameter :PostviewImageSize
 puts "current value   : #{result[:current]}"
 puts "available values: #{result[:available]}"
 puts "supported values: #{result[:supported]}"
 ```
-
-Here the difference of available values and supported values:
-
-* Available values: Values that can be set now.
-* Supported values: All possible values of the parameter.
-
-So, the number of available values can be smaller than that of supported values for some reasons.
 
 
 ## Set parameters
@@ -57,7 +59,7 @@ If the value is set successfuly, `result[:current]` is the new value and `result
 If the new value and old value are equal, `result[:old]` is set `nil`.
 
 ```ruby
-result = cam.set_parameter :MovieQuality, 'HQ'
+result = cam.set_parameter :PostviewImageSize, 'HQ'
 if result[:old]
   puts "The value is changed from '#{result[:old]}' to '#{result[:current]}'."
 else
