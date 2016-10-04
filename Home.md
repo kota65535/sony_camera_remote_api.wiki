@@ -7,7 +7,7 @@
 * **Tutorials**
     * [Connect your PC to the camera](Connect your PC to the camera)
     * [Changing Parameters](Accessing parameters)
-    * **Capturing Still Images**
+    * [Capturing Still Images](Capturing Still Images)
         - [Single Shooting](Single shooting)
         - [Continuous Shooting](Continuous shooting)
         - [Interval Still Recording](Interval still recording)
