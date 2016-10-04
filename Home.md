@@ -13,7 +13,7 @@
         - [Interval Still Recording](Interval still recording)
     * [Recording Movies](Record movies)
     * [Contents Transfer](Contents transfer)
-    * [Liveview Streaming](Liveview streaming)
+    * [Streaming Live View](Streaming Live View)
     * [Zoom and focus]
 * [Using Sony Camera Remote CLI](Using Sony Camera Remote CLI)
 * **Advanced topics**
