@@ -1,6 +1,6 @@
 The first step to utilize Sony Camera Remote API is connecting your camera to the PC (or device) with Direct Wi-Fi. 
 Maybe you want to do it programmatically like Android or iOS rather than clicking buttons, don't you? 
-If you are using Linux or MacOS machine, you can use `SonyCameraRemoteAPI::Shelf` class the enables you to manage Wi-Fi connectivity for multiple cameras.
+If you are using **Linux** or **MacOS** machine, you can use `SonyCameraRemoteAPI::Shelf` class the enables you to manage Wi-Fi connectivity for multiple cameras.
 
 To initialize `Shelf` class, you have to specify the configuration file path where Wi-Fi configurations are saved. If not specified, the default path `~/sonycam.shelf` is used.
 Then, add your camera's Wi-Fi configuration by `shelf#add`. It consists of 3 elements: SSID, password and interface by which you connect. Once cameras are added, they are saved immediately to the configuration file. So you don't have to add cameras each time.
