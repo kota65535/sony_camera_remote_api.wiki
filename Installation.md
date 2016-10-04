@@ -14,4 +14,4 @@ Or install it yourself as:
 
 [Sony Camera Remote CLI](Using Sony Camera Remote CLI) is also installed as an executable file **`sonycam`**.
 
-If you haven't got API reference, download it from [Sony's website](https://developer.sony.com/downloads/all/sony-camera-remote-api-beta-sdk/).
+It is recommended to download *Sony Camera Remote API SDK* from [Sony's website](https://developer.sony.com/downloads/all/sony-camera-remote-api-beta-sdk/), that includes the **API reference**.
