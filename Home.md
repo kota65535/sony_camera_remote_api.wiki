@@ -5,7 +5,7 @@
 * [Installation](Installation)
 * [Supported APIs for Each Compatible Camera](Supported APIs for Each Compatible Camera)
 * **Tutorials**
-    * [Connect Your Camera](Connect your camera)
+    * [Connect your PC to the camera](Connect your PC to the camera)
     * [Changing Parameters](Accessing parameters)
     * **Capturing Still Images**
         - [Single Shooting](Single shooting)
