@@ -9,6 +9,7 @@ It has following subcommands.
 | `intstill`   | Do interval still recording |
 | `movie`      | Record a movie              |
 | `looprec`    | Do loop recording           |
+| `liveview`   | Start liveview              |
 | `contents`   | Transfer contents           |
 | `shelf`      | Manage camera connections   |
 
