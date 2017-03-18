@@ -3,7 +3,7 @@
 ## Navigation
 
 * [Installation](Installation)
-* [Supported APIs for Each Compatible Camera](Supported APIs for Each Compatible Camera)
+* [Supported APIs for Each Compatible Camera](Supported-APIs-for-Each-Compatible-Camera)
 * **Tutorials**
     * [Connect your PC to the camera](Connect your PC to the camera)
     * [Changing Parameters](Accessing parameters)
